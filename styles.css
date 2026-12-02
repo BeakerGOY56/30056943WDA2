@@ -1,41 +1,50 @@
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: #db1717;
     margin: 0;
     padding: 0;
 }
 
 header {
     background-color: #333;
-    color: #fff;
+    color: #0616c6;
     text-align: center;
     padding: 10px;
 }
 
 /* Notice the "." to reference the class identifier */
 .main {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 20px auto;
+    background: white;
     padding: 20px;
     border-radius: 8px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
 
 table {
     width: 100%;
     border-collapse: collapse;
-    margin-top: 20px;
+    margin: 20px auto;
+    background-color: white;
 }
 
 th, td {
     border: 1px solid #ddd;
-    padding: 10px;
-    text-align: left;
+    padding: 15px;
+    vertical-align: middle;
 }
 
 th {
     background-color: #333;
-    color: #fff;
+    color: white;
+    text-align: center;
+}
+
+td img {
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: auto;
 }
 
 /* Notice the "." to reference the class identifier */
